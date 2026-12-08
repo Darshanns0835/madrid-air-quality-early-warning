@@ -1,0 +1,20 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.vscode/
+.agents/
+.claude/
+catboost_info/
+*.zip
+/backups/
+/madrid_aq_ews 4/
+data/
+outputs/
+PAPER_OUTPUTS/
+FINAL_JOURNAL_PUBLICATION_PACKAGE
